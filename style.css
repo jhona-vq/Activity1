@@ -1,0 +1,431 @@
+body,
+html{
+  padding:0;
+  margin:0;
+  width: 100%;
+  height: 100%;
+  font-family: "Gilroy", "Helvetica Neue", Arial, sans-serif;
+}
+
+a{
+  padding: 0;
+  margin: 0;
+  text-decoration: none;
+}
+div{
+  padding: 0;
+  margin: 0;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    gap:49px;
+}
+a{
+    color:#444444;
+    font-size: 16px;
+    font-family: Helvetica;
+}
+.header-container{
+    /* border: 5px solid red; */
+   z-index: 99999;
+}
+.header-top{
+    /* border: black solid 5px; */
+    display: flex;
+    justify-content: space-between;
+    max-width: 1300px;
+    padding-left: 70px;
+    padding-right: 70px;
+    padding-top: 30px;
+}
+
+.linker{
+    max-width: 700px;
+    /* border: blue 5px solid ; */
+    
+}
+.get{
+    border-radius: 15px;
+    padding: 20px 20px 20px 20px;
+    background-color: #0594FF;
+    color:#ffffff;
+    font-weight: 700;
+}
+.logo{
+    /* border: black 5px solid ; */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+}
+.logo img{
+    max-width: 207px;
+}
+.logo-text {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: 'Helvetica', sans-serif;
+}
+
+.logo-text .blue {
+  color: #0594FF; /* blue para sa O. */
+}
+
+.logo-text .black {
+  color: #000; /* black para sa Consultation */
+}
+.header-bottom{
+    /* border: green 5px solid; */
+    padding-bottom: 420px;
+}
+.left-bottom{
+    max-width: 581px;
+    margin-left: 135px;
+    margin-top: 220px;
+    /* border: black 5px solid; */
+}
+.meet{
+    font-family: "Gilroy";
+    font-weight: 500;
+    font-size: 14px;
+    margin-left: 10px;
+    margin-bottom: 26px;
+} 
+.meet::after {
+    content: '';
+    display: inline-block;  
+    width: 63px;
+    height: 2px;
+    background-color: #444444;
+    margin-left: 8px; 
+    vertical-align: middle; 
+}
+
+
+.our {
+  font-family: 'Gilroy', sans-serif;
+  font-weight: 300;     
+  font-size: 64px;         
+  color: #444444;         
+  margin: 0;
+  line-height: 1.2;
+}
+
+.doc {
+  display: block;     
+  font-weight: 500;   
+  font-size: 80px;
+  color: #0094FF;    
+}
+.online {
+  display: block;     
+  font-weight: 500;   
+  font-size: 60px;
+  color: #0094FF;     
+}
+.he{
+    max-width: 487px;
+    color:#878787;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 37px;
+}
+.btn1{
+    background-color:#0594FF;
+    width: 245px;
+    height: 57px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    margin-top: 40px;
+}
+.class-btns{
+    display: flex;
+    gap: 30px;
+}
+.btn2{
+    width: 150px;
+    height: 57px;
+    background-color:#fff;
+    border: #878787 1px solid;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #878787;
+    margin-top: 40px;
+}
+
+.right-bottom {
+    /* border: black 5px solid; */
+    position: absolute;
+    width: 610px;
+    height: 1040px;
+    right: 0;
+    top: 0px;
+    background: linear-gradient(180deg, #CCE8FF 0%, #E6F3FF 100%);
+    z-index: -1;
+     
+}
+.right-bottom img{
+    position: relative;
+    width: 781px;
+    left:-195px;
+    top: 100px;
+}
+
+
+
+/* OUR STATS */
+.our-stats{
+    /* border: blue 5px solid ; */
+    display: flex;
+    justify-content: center;
+
+}
+.stats-container{
+    /* border: red 5px solid; */
+    max-width: 1116px;
+    padding: 20px 162px 60px 162px;
+}
+.stats{
+    max-width: 701px;
+    /* border: red 5px solid; */
+    font-family:"Gilroy", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 500;
+    font-size: 50px;
+    text-align: center;
+    margin: 0;
+}
+.and{
+    font-size: 18px;
+    font-family: Helvetica;
+    font-weight: 400;
+    text-align: center;
+    color: #878787;
+    /* border: black 5px solid; */
+    margin-top: 30px;
+    margin-bottom: 70px;
+}
+.stats-top{
+    display: flex;
+    align-items: center;
+    flex-direction:column;
+
+}
+.stats-bottom{
+    display: flex;
+    /* border: #0594FF 5px solid; */
+    max-width: 1116px;
+    justify-content: center;
+    gap: 40px;
+}
+.patient{
+    /* border: black 5px solid; */
+    text-align: center;
+    width: 200px;
+}
+p{
+    margin: 0;
+}
+.num{
+    font-size: 50px;
+    font-weight: 500;
+    font-family: "Gilroy", "Helvetica Neue", Arial, sans-serif;
+    color: #444444;
+    margin-bottom: 20px;
+}
+.title{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #878787;
+}
+.loc,
+.rate,
+.cunsultation{
+    text-align: center;
+    width: 200px;
+    font-family: "Gilroy", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ABOUT US */
+.about-us{
+    /* border: red 5px solid ; */
+    display: flex;
+    justify-content: center;
+    position: relative;
+
+}
+.about-container{
+    /* border: black 5px solid; */
+    display: flex;
+    width: 1146px;
+
+    
+}
+.about-left{
+    /* border: blueviolet 5px solid; */
+    position: absolute;
+    top: 50px;
+    z-index: 9999;
+
+}
+.about-right{
+    /* border: black 5px solid; */
+    width: 754px;
+    position: absolute;
+    right:0;
+}
+
+.matanda img{
+    width:754px;
+    z-index: -1;
+}
+.dot img {
+    width:100px;
+    position: absolute;
+    bottom:-40px;
+    left: -55px;
+    z-index: -1;
+}
+.us{
+    color: #444444;
+    font-family: "Gilroy", "Helvetica Neue", Arial, sans-serif;
+    font-weight: 500;
+    font-size: 50px;
+
+}
+.residence{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    width: 510px;
+    color: #878787;
+    margin-top: 40px;
+    margin-bottom: 90px;
+    z-index: 9999;
+
+}
+.read{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.dot{
+    width: 100px;
+}
+.bg-white{
+    position:absolute;
+    display: flex;
+    justify-content: flex-start;
+    background-color:rgba(255, 255, 255, 0.8);
+    width: 592px;
+    height: 389px;
+    z-index: 9999;
+    top: 50px;
+}
+
+.read-arrow {
+  width: 16px; /* adjust size as needed */
+  height: auto;
+}
+
+/* HOW IT WORKS */
+.how {
+  margin-top: 600px;
+  display: flex;
+  justify-content: center;
+}
+
+.how-container {
+  width: 1146px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.how-title {
+  font-size: 50px;
+  font-weight: 500;
+  font-family: "Gilroy", "Helvetica Neue", Arial, sans-serif;
+  color: #444444;
+  margin-bottom: 20px;
+}
+
+.how-text {
+  font-size: 18px;
+  font-weight: 400;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #878787;
+  margin-bottom: 60px;
+}
+
+.bottom-how {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.acc {
+  width: 264px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  padding: 40px 20px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: flex-start;
+  padding-top: 10px;
+  
+}
+.acc:first-child {
+  border-bottom: 3px solid #0094FF; /* Blue line */
+}
+
+.acc:hover {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transform: translateY(-5px);
+}
+
+.bap {
+  font-size: 80px;
+  font-weight: 800;
+  color: #e0e0e0; /* light gray */
+  text-align: left;
+  margin-bottom: 0;
+  margin-top: -5px;
+}
+
+
+.create {
+  font-size: 20px;
+  font-weight: 700;
+  color: #444444;
+  margin: 0 0 20px 0;
+  text-align: center;
+  font-family: "Gilroy", "Helvetica Neue", Arial, sans-serif;
+  text-align: left;    
+  display: inline-block; 
+  margin-top: -40px;
+  margin-bottom: 5;
+}
+.create span {
+  display: block;   
+}
+
+
+.latte {
+  font-size: 16px;
+  font-weight: 400;
+  color: #878787;
+  text-align: center;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;    
+  display: inline-block; 
+}
